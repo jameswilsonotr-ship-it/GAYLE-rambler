@@ -37,3 +37,12 @@
 [submodule "repos/Box"]
 	path = repos/Box
 	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-Box.git
+[submodule "repos/mobilerun-portal"]
+	path = repos/mobilerun-portal
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-mobilerun-portal.git
+[submodule "repos/OSS-DocumentScanner"]
+	path = repos/OSS-DocumentScanner
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-OSS-DocumentScanner.git
+[submodule "repos/ShizukuRunner"]
+	path = repos/ShizukuRunner
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-ShizukuRunner.git
