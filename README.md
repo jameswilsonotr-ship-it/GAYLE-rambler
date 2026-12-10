@@ -37,7 +37,7 @@ These permanent links **always** point to the newest verified build on GitHub Re
 
 ## 🧭 What This Project Does
 
-Read [`PHILOSOPHY.md`](./PHILOSOPHY.md) and [`ARCHITECTURE_WISPR_FLOW_PLUS.md`](./ARCHITECTURE_WISPR_FLOW_PLUS.md) for the complete origin specification, Wispr Flow research, front-end topic classifier, and 17-paragraph parallel ramble dispatcher.
+Read [`PHILOSOPHY.md`](./PHILOSOPHY.md), [`FEATURE_BRANCHES_AND_TESTS.md`](./FEATURE_BRANCHES_AND_TESTS.md), and [`ARCHITECTURE_WISPR_FLOW_PLUS.md`](./ARCHITECTURE_WISPR_FLOW_PLUS.md) for the complete origin specification, Wispr Flow research, front-end topic classifier, and 17-paragraph parallel ramble dispatcher.
 
 - **Track A (Native Gboard + Pixel 11 Pro Private AICore/Astrea):** Morphe patch bundles (`PixelBoard`, `Gboard-patches`, `Gboard_Pro`, `gboard-rambler-enhancements`, `gboard-rambler-custom-endpoint`).
 - **Track B (Owned Standalone Kotlin/Gradle APKs — Wispr Flow++):** `burble` (floating bubble over *any* keyboard), `humming-keyboard` (100% offline Parakeet on `sherpa-onnx`), and `offline-voice-input` (universal local `RecognitionService`).
@@ -54,6 +54,10 @@ Read [`PHILOSOPHY.md`](./PHILOSOPHY.md) and [`ARCHITECTURE_WISPR_FLOW_PLUS.md`](
 | `repos/gboard-rambler-enhancements` | [GAYLE-rambler-enhancements](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-enhancements) | [abotmaker/gboard-rambler-enhancements](https://github.com/abotmaker/gboard-rambler-enhancements) | Power-user Rambler Morphe pack (Custom Instructions, MUSE_STATS, cursor edits) |
 | `repos/gboard-rambler-custom-endpoint` | [GAYLE-rambler-custom-endpoint](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-custom-endpoint) | [Zioyre/gboard-rambler-custom-endpoint](https://github.com/Zioyre/gboard-rambler-custom-endpoint) | Toggleable custom self-hosted / local streaming endpoint patch |
 | `repos/offline-voice-input` | [GAYLE-rambler-offline-voice-input](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-offline-voice-input) | [notune/android_transcribe_app](https://github.com/notune/android_transcribe_app) | Pure on-device voice IME + `RecognitionService` for any keyboard's mic |
+| `repos/cliphistory` | [GAYLE-rambler-cliphistory](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-cliphistory) | [saroo98/cliphistory-android](https://github.com/saroo98/cliphistory-android) | Forked clipboard / Shizuku dual-stream / Pixel AICore module |
+| `repos/ClipCascade` | [GAYLE-rambler-ClipCascade](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-ClipCascade) | [Sathvik-Rao/ClipCascade](https://github.com/Sathvik-Rao/ClipCascade) | Forked clipboard / Shizuku dual-stream / Pixel AICore module |
+| `repos/cally` | [GAYLE-rambler-cally](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-cally) | [LyoSU/cally](https://github.com/LyoSU/cally) | Forked clipboard / Shizuku dual-stream / Pixel AICore module |
+| `repos/ai-edge-gallery` | [GAYLE-rambler-ai-edge-gallery](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-ai-edge-gallery) | [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) | Forked clipboard / Shizuku dual-stream / Pixel AICore module |
 | `repos/humming-keyboard` | [GAYLE-rambler-humming-keyboard](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-humming-keyboard) | [muhib-karim/humming-keyboard](https://github.com/muhib-karim/humming-keyboard) | 100% local/offline Apache-2.0 keyboard (FlorisBoard + NVIDIA Parakeet) |
 
 ```text

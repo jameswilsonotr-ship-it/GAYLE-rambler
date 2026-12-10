@@ -22,3 +22,15 @@
 [submodule "repos/offline-voice-input"]
 	path = repos/offline-voice-input
 	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-offline-voice-input.git
+[submodule "repos/cliphistory"]
+	path = repos/cliphistory
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-cliphistory.git
+[submodule "repos/ClipCascade"]
+	path = repos/ClipCascade
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-ClipCascade.git
+[submodule "repos/cally"]
+	path = repos/cally
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-cally.git
+[submodule "repos/ai-edge-gallery"]
+	path = repos/ai-edge-gallery
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-ai-edge-gallery.git
