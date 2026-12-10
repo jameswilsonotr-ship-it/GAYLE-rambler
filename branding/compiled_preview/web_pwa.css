@@ -1,0 +1,18 @@
+/* GAYLE Unified Web/PWA CSS — theme=vesper app=GAYLE-rambler-burble */
+:root {
+  --gayle-bg: #070E1A;
+  --gayle-surface: #0D1B2A;
+  --gayle-surface-variant: #132942;
+  --gayle-primary: #0047AB;
+  --gayle-accent: #00E5FF;
+  --gayle-accent-soft: #38BDF8;
+  --gayle-text: #F1F5F9;
+  --gayle-muted: #94A3B8;
+  --gayle-border: #1E3A5F;
+  --gayle-badge-color: #00E5FF;
+}
+body {
+  background: var(--gayle-bg);
+  color: var(--gayle-text);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}

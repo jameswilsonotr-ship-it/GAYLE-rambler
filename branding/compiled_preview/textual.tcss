@@ -1,0 +1,5 @@
+/* GAYLE Unified Textual TCSS — theme=vesper */
+Screen { background: #070E1A; color: #F1F5F9; }
+Header { background: #0047AB; color: #ffffff; text-style: bold; }
+.panel { background: #0D1B2A; border: solid #1E3A5F; }
+.badge { color: #00E5FF; text-style: bold; }

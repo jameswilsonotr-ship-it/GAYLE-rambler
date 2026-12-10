@@ -1,0 +1,14 @@
+{
+  "app": "GAYLE-rambler-burble",
+  "theme": "vesper",
+  "badge_shape": "circle",
+  "badge_color": "#00E5FF",
+  "palette_hex": [
+    "#070E1A",
+    "#0D1B2A",
+    "#0047AB",
+    "#00E5FF",
+    "#00E5FF"
+  ],
+  "prompt_fragment": "deep midnight navy #070E1A obsidian backdrop, electric cobalt #0047AB and cyan #00E5FF bioluminescent rim lighting, crisp neon-white #F8FAFC vector contour glow, pirate-hat orca motif, surrealist cyber-nautical atmosphere, circle geometric insignia glowing in #00E5FF"
+}

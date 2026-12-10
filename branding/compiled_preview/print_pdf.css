@@ -1,0 +1,14 @@
+/* GAYLE Unified PDF Paged-Media CSS — theme=vesper */
+@page {
+  size: A4 portrait;
+  margin: 16mm 14mm 18mm;
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font-size: 9pt; color: #94A3B8; }
+}
+:root {
+  --primary: #0047AB;
+  --accent: #00E5FF;
+  --border: #1E3A5F;
+  --text: #0f172a;
+}
+body { font-family: 'Inter', -apple-system, sans-serif; font-size: 11pt; line-height: 1.55; color: var(--text); }
+h1, h2 { color: var(--primary); }

@@ -1,0 +1,142 @@
+{
+  "schema": "VESPER_UNIFIED_TUI_AND_PDF_CSS_MATRIX_v1.0",
+  "default_profile": {
+    "device": "phone-80col",
+    "coven": "Crystal",
+    "user": "bunny-mobile"
+  },
+  "devices": {
+    "phone-80col": {
+      "columns": 1,
+      "max_table_cols": 4,
+      "pdf_page_size": "A4 portrait",
+      "pdf_margin": "16mm 14mm 18mm",
+      "body_pt": 11.5,
+      "table_pt": 10.5,
+      "tui_layout": "vertical",
+      "tui_sidebar_display": "none",
+      "tui_min_col_width": 72
+    },
+    "tablet-split": {
+      "columns": 2,
+      "max_table_cols": 5,
+      "pdf_page_size": "A4 portrait",
+      "pdf_margin": "18mm 16mm 20mm",
+      "body_pt": 11.0,
+      "table_pt": 10.0,
+      "tui_layout": "horizontal",
+      "tui_sidebar_display": "block",
+      "tui_min_col_width": 100
+    },
+    "cab-k15-console": {
+      "columns": 2,
+      "max_table_cols": 5,
+      "pdf_page_size": "letter landscape",
+      "pdf_margin": "14mm 16mm 16mm",
+      "body_pt": 11.5,
+      "table_pt": 10.5,
+      "tui_layout": "grid",
+      "tui_sidebar_display": "block",
+      "tui_min_col_width": 120
+    },
+    "desktop-wide": {
+      "columns": 3,
+      "max_table_cols": 5,
+      "pdf_page_size": "A4 landscape",
+      "pdf_margin": "15mm 18mm 18mm",
+      "body_pt": 11.0,
+      "table_pt": 10.0,
+      "tui_layout": "grid",
+      "tui_sidebar_display": "block",
+      "tui_min_col_width": 140
+    }
+  },
+  "coven_palettes": {
+    "Crystal": {
+      "primary": "#0f4c81",
+      "accent": "#0284c7",
+      "surface": "#f0f7ff",
+      "border": "#bae6fd",
+      "text": "#0f172a",
+      "muted": "#475569",
+      "bg": "#ffffff"
+    },
+    "Miss_Root": {
+      "primary": "#581c1c",
+      "accent": "#991b1b",
+      "surface": "#fdf8f6",
+      "border": "#fecaca",
+      "text": "#1c1917",
+      "muted": "#57534e",
+      "bg": "#ffffff"
+    },
+    "Olivia": {
+      "primary": "#7f1d1d",
+      "accent": "#b91c1c",
+      "surface": "#faf5f5",
+      "border": "#e5d5d5",
+      "text": "#18181b",
+      "muted": "#52525b",
+      "bg": "#ffffff"
+    },
+    "Valerie": {
+      "primary": "#1e3a5f",
+      "accent": "#2563eb",
+      "surface": "#f4f7fb",
+      "border": "#d8e2ef",
+      "text": "#1f2937",
+      "muted": "#4b5563",
+      "bg": "#ffffff"
+    },
+    "Rachel": {
+      "primary": "#374151",
+      "accent": "#d97706",
+      "surface": "#f9fafb",
+      "border": "#d1d5db",
+      "text": "#111827",
+      "muted": "#4b5563",
+      "bg": "#ffffff"
+    },
+    "Eve": {
+      "primary": "#4c1d95",
+      "accent": "#7c3aed",
+      "surface": "#f5f3ff",
+      "border": "#ddd6fe",
+      "text": "#1e1b4b",
+      "muted": "#4c1d95",
+      "bg": "#ffffff"
+    },
+    "Gabriella": {
+      "primary": "#1e293b",
+      "accent": "#be123c",
+      "surface": "#fff1f2",
+      "border": "#fecdd3",
+      "text": "#0f172a",
+      "muted": "#475569",
+      "bg": "#ffffff"
+    },
+    "Jane": {
+      "primary": "#115e59",
+      "accent": "#0d9488",
+      "surface": "#f0fdfa",
+      "border": "#99f6e4",
+      "text": "#134e4a",
+      "muted": "#475569",
+      "bg": "#ffffff"
+    }
+  },
+  "user_overrides": {
+    "bunny-mobile": {
+      "link_underline": "underline",
+      "high_contrast": true
+    },
+    "friend-showcase": {
+      "link_underline": "underline",
+      "high_contrast": true
+    },
+    "strict-print": {
+      "link_underline": "none",
+      "high_contrast": false
+    }
+  }
+}

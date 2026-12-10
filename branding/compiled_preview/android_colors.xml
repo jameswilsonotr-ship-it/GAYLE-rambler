@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Auto-generated from gayle_design_tokens.json (theme=vesper, app=GAYLE-rambler-burble, badge=circle) -->
+<resources>
+    <color name="gayle_bg">#070E1A</color>
+    <color name="gayle_surface">#0D1B2A</color>
+    <color name="gayle_primary">#0047AB</color>
+    <color name="gayle_accent">#00E5FF</color>
+    <color name="gayle_text">#F1F5F9</color>
+    <color name="gayle_badge">#00E5FF</color>
+</resources>

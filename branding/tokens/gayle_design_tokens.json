@@ -1,0 +1,132 @@
+{
+  "schema": "GAYLE_UNIFIED_BRAND_TOKENS_v1.0",
+  "default_theme": "vesper",
+  "master_icon": {
+    "id": "pirate_orca_neon_v1",
+    "description": "Glowing neon-white line-art killer whale (orca) wearing a pirate tricorn hat with a skull-and-crossbones flank emblem, leaping upward-right over a dark wireframe grid.",
+    "raw_asset": "branding/assets/orca_pirate_master_raw.png",
+    "square_asset": "branding/assets/orca_pirate_master_square.png",
+    "adaptive_safe_zone_dp": 66,
+    "viewport_dp": 108
+  },
+  "themes": {
+    "vesper": {
+      "display_name": "Vesper O-8 Navy",
+      "bg_gradient": [
+        "#1B365D",
+        "#0F2342",
+        "#070E1A"
+      ],
+      "bg": "#070E1A",
+      "surface": "#0D1B2A",
+      "surface_variant": "#132942",
+      "primary": "#0047AB",
+      "accent": "#00E5FF",
+      "accent_soft": "#38BDF8",
+      "text": "#F1F5F9",
+      "muted": "#94A3B8",
+      "border": "#1E3A5F",
+      "icon_stroke": "#F8FAFC",
+      "icon_glow": "#00E5FF",
+      "diffusion_style_fragment": "deep midnight navy #070E1A obsidian backdrop, electric cobalt #0047AB and cyan #00E5FF bioluminescent rim lighting, crisp neon-white #F8FAFC vector contour glow, pirate-hat orca motif, surrealist cyber-nautical atmosphere"
+    },
+    "olivia": {
+      "display_name": "Olivia Crimson",
+      "bg_gradient": [
+        "#3B0A14",
+        "#1F060B",
+        "#0D0305"
+      ],
+      "bg": "#0D0305",
+      "surface": "#1A080C",
+      "surface_variant": "#2D0F16",
+      "primary": "#990012",
+      "accent": "#FF2E4C",
+      "accent_soft": "#FB7185",
+      "text": "#FAF5F5",
+      "muted": "#A1888C",
+      "border": "#581C1C",
+      "icon_stroke": "#FFF1F2",
+      "icon_glow": "#FF2E4C",
+      "diffusion_style_fragment": "deep velvet obsidian #0D0305 backdrop, crimson #990012 and ruby #FF2E4C edge glow, crisp neon-white line-art orca motif, surrealist dark noir atmosphere"
+    },
+    "bunny_bratts": {
+      "display_name": "Bunny C.H.A.O.S. B.R.A.T.T.S.",
+      "bg_gradient": [
+        "#2E1065",
+        "#1E1B4B",
+        "#090714"
+      ],
+      "bg": "#090714",
+      "surface": "#16112B",
+      "surface_variant": "#261D47",
+      "primary": "#7C3AED",
+      "accent": "#00FF88",
+      "accent_soft": "#2DD4BF",
+      "text": "#F5F3FF",
+      "muted": "#A5B4FC",
+      "border": "#4C1D95",
+      "icon_stroke": "#FFFFFF",
+      "icon_glow": "#00FF88",
+      "diffusion_style_fragment": "galaxy nebula violet #2E1065 to deep void #090714 backdrop, emerald #00FF88 interlock light and teal #2DD4BF rim highlights, neon-white pirate orca motif, surrealist nocturnal industrial aesthetic"
+    }
+  },
+  "apps": {
+    "GAYLE-rambler-burble": {
+      "label": "GAYLE Burble",
+      "theme": "vesper",
+      "badge_shape": "circle",
+      "badge_color": "#00E5FF",
+      "role": "Floating Voice Rambler"
+    },
+    "GAYLE-rambler-cliphistory": {
+      "label": "GAYLE Clip",
+      "theme": "vesper",
+      "badge_shape": "square",
+      "badge_color": "#00FF88",
+      "role": "Shizuku Clipboard Vault"
+    },
+    "GAYLE-rambler-mobilerun-portal": {
+      "label": "GAYLE Portal",
+      "theme": "vesper",
+      "badge_shape": "diamond",
+      "badge_color": "#A855F7",
+      "role": "Read-Only Accessibility Bridge"
+    },
+    "GAYLE-rambler-humming-keyboard": {
+      "label": "GAYLE Keys",
+      "theme": "vesper",
+      "badge_shape": "triangle",
+      "badge_color": "#38BDF8",
+      "role": "Voice Keyboard IME"
+    },
+    "GAYLE-rambler-ai-edge-gallery": {
+      "label": "GAYLE Edge",
+      "theme": "vesper",
+      "badge_shape": "hexagon",
+      "badge_color": "#F59E0B",
+      "role": "On-Device TPU Model Lab"
+    },
+    "GAYLE-rambler-OSS-DocumentScanner": {
+      "label": "GAYLE Scan",
+      "theme": "vesper",
+      "badge_shape": "rounded_square",
+      "badge_color": "#10B981",
+      "role": "Open-Source PDF + OCR Scanner"
+    },
+    "GAYLE-rambler-ShizukuRunner": {
+      "label": "GAYLE Shell",
+      "theme": "vesper",
+      "badge_shape": "chevron",
+      "badge_color": "#F43F5E",
+      "role": "Shizuku Command Runner"
+    },
+    "GAYLE-rambler-Box": {
+      "label": "GAYLE Box",
+      "theme": "vesper",
+      "badge_shape": "octagon",
+      "badge_color": "#22D3EE",
+      "role": "Offline AI Suite"
+    }
+  }
+}
