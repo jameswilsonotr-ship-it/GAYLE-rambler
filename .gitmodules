@@ -34,3 +34,6 @@
 [submodule "repos/ai-edge-gallery"]
 	path = repos/ai-edge-gallery
 	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-ai-edge-gallery.git
+[submodule "repos/Box"]
+	path = repos/Box
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-Box.git
