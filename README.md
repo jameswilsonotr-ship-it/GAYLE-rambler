@@ -4,7 +4,7 @@
 
 Umbrella hub and local-synced Git workspace for forked Google **Rambler** voice-dictation mods, standalone Android Kotlin APKs, self-hosted streaming endpoint patches, and pure local/offline alternatives targeted for **Google Pixel 11 Pro**.
 
-Read [`PHILOSOPHY.md`](./PHILOSOPHY.md) for the complete origin specification, feature roadmap, and two-track engineering philosophy.
+Read [`PHILOSOPHY.md`](./PHILOSOPHY.md) and [`ARCHITECTURE_WISPR_FLOW_PLUS.md`](./ARCHITECTURE_WISPR_FLOW_PLUS.md) (Wispr Flow research, front-end topic classifier, and 17-paragraph parallel ramble dispatcher) for the complete origin specification, feature roadmap, and two-track engineering philosophy.
 
 ## Forked Repositories (`repos/`)
 
@@ -16,6 +16,7 @@ Read [`PHILOSOPHY.md`](./PHILOSOPHY.md) for the complete origin specification, f
 | `repos/gboard-rambler-enhancements` | [GAYLE-rambler-enhancements](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-enhancements) | [abotmaker/gboard-rambler-enhancements](https://github.com/abotmaker/gboard-rambler-enhancements) | Power-user Rambler Morphe pack (Custom Instructions, MUSE_STATS, cursor edits) |
 | `repos/burble` | [GAYLE-rambler-burble](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-burble) | [T0mSIlver/burble](https://github.com/T0mSIlver/burble) | Standalone Kotlin/Gradle Android APK (floating-bubble Rambler under any keyboard) |
 | `repos/gboard-rambler-custom-endpoint` | [GAYLE-rambler-custom-endpoint](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-custom-endpoint) | [Zioyre/gboard-rambler-custom-endpoint](https://github.com/Zioyre/gboard-rambler-custom-endpoint) | Toggleable custom self-hosted / local streaming endpoint patch for Gboard Rambler |
+| `repos/offline-voice-input` | [GAYLE-rambler-offline-voice-input](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-offline-voice-input) | [notune/android_transcribe_app](https://github.com/notune/android_transcribe_app) | Pure on-device voice IME + RecognitionService working from any keyboard's mic |
 | `repos/humming-keyboard` | [GAYLE-rambler-humming-keyboard](https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-humming-keyboard) | [muhib-karim/humming-keyboard](https://github.com/muhib-karim/humming-keyboard) | 100% local/offline Apache-2.0 Android keyboard (FlorisBoard + NVIDIA Parakeet on `sherpa-onnx`) |
 
 ## Clone with All Submodules

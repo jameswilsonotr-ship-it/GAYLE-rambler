@@ -19,3 +19,6 @@
 [submodule "repos/humming-keyboard"]
 	path = repos/humming-keyboard
 	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-humming-keyboard.git
+[submodule "repos/offline-voice-input"]
+	path = repos/offline-voice-input
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-offline-voice-input.git
