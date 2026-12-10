@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0.0",
+  "flow_name": "GAYLE_Rambler_Transcript_Router_v1",
+  "target_app": "com.llamalab.automate",
+  "compliance_notice": "STRICT 49 CFR 395.22: Read-only on RTI Workflow (Go.Driver) My Loads / Workflow screens only. ZERO ELD or J1939 writes.",
+  "intent_contract": {
+    "inbound_trigger_action": "com.gayle.rambler.ACTION_TRANSCRIPT_CAPTURED",
+    "outbound_clip_action": "com.gayle.clip.ACTION_STORE_CLIP",
+    "control_start_action": "com.gayle.rambler.ACTION_START_LISTEN",
+    "control_stop_action": "com.gayle.rambler.ACTION_STOP_LISTEN"
+  },
+  "variables": {
+    "raw_extras": "Dictionary from Broadcast receive block",
+    "text": "Transcript string (extra_text)",
+    "source_app": "Originating app package (extra_source_app)",
+    "timestamp_ms": "Epoch ms (extra_timestamp_ms)",
+    "topic_tag": "Resolved tag from extra_topic_tag or regex classifier",
+    "pin_clip": "Boolean (1 = pin high-priority load/fuel/fleet notes)",
+    "formatted_clip": "Final tagged string '[TAG] text'"
+  },
+  "blocks": [
+    {
+      "id": 1,
+      "type": "flow_beginning",
+      "label": "Start: GAYLE Transcript Router",
+      "next": [2]
+    },
+    {
+      "id": 2,
+      "type": "broadcast_receive",
+      "label": "Listen: com.gayle.rambler.ACTION_TRANSCRIPT_CAPTURED",
+      "config": {
+        "action": "com.gayle.rambler.ACTION_TRANSCRIPT_CAPTURED",
+        "proceed": "When broadcast received",
+        "output_extras_var": "raw_extras"
+      },
+      "next": [3]
+    },
+    {
+      "id": 3,
+      "type": "variable_set",
+      "label": "Extract Intent Extras",
+      "config": {
+        "assignments": [
+          { "var": "text", "expr": "raw_extras[\"extra_text\"]" },
+          { "var": "source_app", "expr": "raw_extras[\"extra_source_app\"] ?? \"unknown\"" },
+          { "var": "timestamp_ms", "expr": "raw_extras[\"extra_timestamp_ms\"] ?? (Now * 1000)" },
+          { "var": "topic_tag", "expr": "raw_extras[\"extra_topic_tag\"] ?? \"\"" }
+        ]
+      },
+      "next": [4]
+    },
+    {
+      "id": 4,
+      "type": "expression_true",
+      "label": "Guard: Non-Empty Transcript",
+      "config": {
+        "formula": "text != null && matches(text, \".*\\\\S.*\")"
+      },
+      "yes": [5],
+      "no": [2]
+    },
+    {
+      "id": 5,
+      "type": "variable_set",
+      "label": "Regex Topic Tagger (if extra_topic_tag empty)",
+      "config": {
+        "rules_evaluated_in_order": [
+          { "tag": "LOAD", "regex": "(?i)\\b(load|bol|trip|pickup|delivery|shipper|consignee|trailer|dispatch|rti|workflow)\\b", "pin": true },
+          { "tag": "FUEL", "regex": "(?i)\\b(fuel|diesel|def|gallons|receipt|pilot|loves|ta|petro|scale|cat scale)\\b", "pin": true },
+          { "tag": "MAINT", "regex": "(?i)\\b(tire|brake|oil|coolant|shop|repair|inspection|pretrip|posttrip)\\b", "pin": true },
+          { "tag": "FLEET", "regex": "(?i)\\b(vesper|olivia|valerie|olette|cilia|gayle|spark|shevery|shizuku)\\b", "pin": false },
+          { "tag": "NOTE", "regex": ".*", "pin": false }
+        ],
+        "automate_formula_topic_tag": "topic_tag != \"\" ? topic_tag : (matches(text, \"(?i).*\\\\b(load|bol|trip|pickup|delivery|shipper|consignee|trailer|dispatch|rti|workflow)\\\\b.*\") ? \"LOAD\" : (matches(text, \"(?i).*\\\\b(fuel|diesel|def|gallons|receipt|pilot|loves|ta|petro|scale)\\\\b.*\") ? \"FUEL\" : (matches(text, \"(?i).*\\\\b(tire|brake|oil|coolant|shop|repair|inspection)\\\\b.*\") ? \"MAINT\" : (matches(text, \"(?i).*\\\\b(vesper|olivia|valerie|olette|cilia|gayle|spark|shevery|shizuku)\\\\b.*\") ? \"FLEET\" : \"NOTE\"))))",
+        "automate_formula_pin_clip": "contains([\"LOAD\", \"FUEL\", \"MAINT\"], topic_tag)",
+        "automate_formula_formatted_clip": "\"[\" ++ topic_tag ++ \"] \" ++ text"
+      },
+      "next": [6]
+    },
+    {
+      "id": 6,
+      "type": "broadcast_send",
+      "label": "Wave 2: Send ACTION_STORE_CLIP to app.cliphistory",
+      "config": {
+        "package": "app.cliphistory",
+        "action": "com.gayle.clip.ACTION_STORE_CLIP",
+        "extras": {
+          "extra_text": "text",
+          "extra_tag": "topic_tag",
+          "extra_pin": "pin_clip"
+        }
+      },
+      "next": [7]
+    },
+    {
+      "id": 7,
+      "type": "clipboard_set",
+      "label": "Today Fallback: Set System Clipboard (Auto-Captured by ClipHistory Daemon)",
+      "config": {
+        "content": "formatted_clip",
+        "note": "Disable this block once Wave 2 ACTION_STORE_CLIP is compiled into app.cliphistory to avoid duplicate entries."
+      },
+      "next": [8]
+    },
+    {
+      "id": 8,
+      "type": "file_write",
+      "label": "Append Local NDJSON Log (For Drive / Syncthing / AutoSync)",
+      "config": {
+        "path": "/sdcard/Documents/GAYLE/transcripts_log.jsonl",
+        "append": true,
+        "content_expr": "jsonEncode({\"ts_ms\": timestamp_ms, \"tag\": topic_tag, \"pin\": pin_clip, \"source_app\": source_app, \"text\": text}) ++ \"\\n\""
+      },
+      "next": [2]
+    }
+  ],
+  "companion_control_flows": [
+    {
+      "flow_name": "GAYLE_Trigger_Burble_Start_Today",
+      "description": "Triggers Burble debug build immediately via ShizukuRunner (works before Wave 2).",
+      "block": {
+        "type": "app_start",
+        "package": "com.shizuku.uninstaller",
+        "activity_class": "com.shizuku.uninstaller.Exec",
+        "extras": {
+          "content": "am broadcast -n dev.silver.burble/.DebugReceiver --es do start"
+        }
+      }
+    },
+    {
+      "flow_name": "GAYLE_Trigger_Burble_Start_Wave2",
+      "description": "Triggers Burble release build directly via GAYLE Intent Bus v1.0.",
+      "block": {
+        "type": "broadcast_send",
+        "package": "dev.silver.burble",
+        "action": "com.gayle.rambler.ACTION_START_LISTEN",
+        "extras": {
+          "extra_topic_tag": "LOAD"
+        }
+      }
+    },
+    {
+      "flow_name": "GAYLE_Trigger_Burble_Stop_Wave2",
+      "description": "Stops active Burble dictation and triggers transcript finalization.",
+      "block": {
+        "type": "broadcast_send",
+        "package": "dev.silver.burble",
+        "action": "com.gayle.rambler.ACTION_STOP_LISTEN"
+      }
+    }
+  ]
+}
