@@ -1,0 +1,21 @@
+[submodule "repos/PixelBoard"]
+	path = repos/PixelBoard
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-PixelBoard.git
+[submodule "repos/Gboard-patches"]
+	path = repos/Gboard-patches
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-Gboard-patches.git
+[submodule "repos/Gboard_Pro"]
+	path = repos/Gboard_Pro
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-Gboard_Pro.git
+[submodule "repos/gboard-rambler-enhancements"]
+	path = repos/gboard-rambler-enhancements
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-enhancements.git
+[submodule "repos/burble"]
+	path = repos/burble
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-burble.git
+[submodule "repos/gboard-rambler-custom-endpoint"]
+	path = repos/gboard-rambler-custom-endpoint
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-custom-endpoint.git
+[submodule "repos/humming-keyboard"]
+	path = repos/humming-keyboard
+	url = https://github.com/jameswilsonotr-ship-it/GAYLE-rambler-humming-keyboard.git
